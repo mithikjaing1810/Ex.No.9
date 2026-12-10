@@ -68,22 +68,24 @@ To demonstrate the ability of text-to-video generation tools to reproduce an exi
 **Prompt:**
 
 ```text
-A short video of bored college students sitting in a dull
-classroom, staring at the clock and daydreaming.
+A lone cyclist riding along a quiet countryside road beneath a clear blue sky, surrounded by green fields and trees, with gentle camera movement and natural daylight.
+
+
 ```
 
 **Video Generated:**
 
 
 
-
-https://github.com/user-attachments/assets/c0c9048b-1bec-49f4-b31b-eae5538364d5
-
+https://github.com/user-attachments/assets/e3c75e39-02e4-497e-9d1b-c103873ccd3a
 
 
-**Tools Used:** Hailuo AI Video and Make-A-Video.
 
-**Purpose:** This prompt was used to observe basic animation, environment understanding, and subject motion.
+
+
+**Tools Used:** : PixVerse AI (Pixsa AI) and Make-A-Video
+
+**Purpose:** To provide a short and clear text description that defines the scene, objects, and actions for generating a basic AI video.
 
 .
 ### 2 – Create a Detailed Prompt
@@ -93,41 +95,35 @@ https://github.com/user-attachments/assets/c0c9048b-1bec-49f4-b31b-eae5538364d5
 **Prompt:**
 
 ```text
-A high-energy battle scene featuring multiple One Piece characters
-clashing for fun on a sunny open field near the ocean.
+A cinematic countryside scene featuring a young cyclist riding along a winding road through a beautiful green valley.
 
-Luffy is laughing while stretching his arm for a Gomu Gomu punch,
-Zoro is swinging his three swords with a confident grin,
-Sanji is mid-air delivering a fiery kick,
-Nami is summoning a lightning strike with her Clima-Tact,
-Usopp is firing a slingshot in the background,
-Robin is creating giant arms to block attacks,
-Franky is firing a laser,
-Brook is playing his sword like a violin while slashing,
-and Chopper is in his Monster Point form roaring playfully.
+The cyclist pedals steadily along the quiet road, passing tall trees, colourful wildflowers, and wide open grasslands. Birds fly across the sky while gentle wind moves the leaves and grass.
 
-The sky is bright blue with fluffy clouds, the ocean sparkles
-in the distance, and there's a sense of chaotic fun with
-colorful energy effects, dust clouds, and motion blur to capture
-their dynamic movements.
+The road stretches towards distant mountains, creating a beautiful sense of depth and exploration. Soft sunlight shines through scattered clouds, casting natural shadows across the landscape.
 
-Style: Vibrant anime style, dynamic poses, dramatic action
-lighting, and highly detailed character expressions.
+The camera follows the cyclist smoothly from behind, gradually capturing a wide aerial view of the surrounding scenery.
+
+Style: Photorealistic cinematic video, vibrant natural colours, smooth camera movements, realistic environmental details, atmospheric lighting, and a peaceful mood.
 ```
 
 **Video Generated:**
 
 
 
-https://github.com/user-attachments/assets/43288dc7-ca95-43d5-9e3d-4943f2a567cb
+
+
+https://github.com/user-attachments/assets/5d854f89-0d95-4fda-8075-dccc1238d7b4
 
 
 
-**Tools Used:** Imagen Video and Make-A-Video.
 
-**Purpose:** This prompt was used to assess how well the models handle detailed instructions, character descriptions, and natural scenery with dynamic motion.
 
-**Observation:** A detailed prompt provides more information about the characters, actions, environment, and visual style. However, generating multiple characters with distinct actions consistently can be challenging.
+**Tools Used:** Hailuo AI Video and Make-A-Video.
+
+
+**Purpose:** To generate a detailed AI video by providing an elaborate prompt describing the characters, environment, actions, visual effects, and camera movements.
+
+**Observation:** The generated video contained more visual details, realistic movements, and a well-defined environment. The detailed prompt helped produce a more engaging and visually rich output than a simple prompt.
 
 ###  3 – Advanced Creative Prompt
 
